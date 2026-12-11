@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8d05288a-6a21-46da-b432-cdf8d480d100" name="Changes" comment="1.0" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$/.." value="ExtraPointsJava" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="UPDATE_TYPE" value="REBASE" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;sadykovagulish-blip&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/sadykovagulish-blip/StringHometask.git&quot;,
+    &quot;accountId&quot;: &quot;b3459e65-7c64-405e-80da-916d3c3b1685&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.3815648022401397" />
+      <entry key="MS500" value="1.8247335486100815" />
+      <entry key="S2" value="1.9529682151670884" />
+      <entry key="S5" value="1.9820049561484023" />
+      <entry key="S10" value="2.117557925668761" />
+      <entry key="S30" value="5.0513554172722035" />
+      <entry key="S60" value="8.766261278479494" />
+      <entry key="M2" value="12.074420876407986" />
+      <entry key="M5" value="14.837897514104892" />
+      <entry key="M10" value="16.82195452504794" />
+      <entry key="M15" value="19.058173374073295" />
+      <entry key="M30" value="27.902635748070107" />
+      <entry key="H1" value="54.372610541114895" />
+      <entry key="H2" value="116.02815934620178" />
+      <entry key="H4" value="215.51899046320565" />
+      <entry key="D1" value="440.71206767084254" />
+      <entry key="W1" value="509.2405869053978" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="3.4329854607179065E-141" />
+      <entry key="S10" value="5.868861110288623E-71" />
+      <entry key="S30" value="4.750017703545057E-24" />
+      <entry key="S60" value="3.627707378660046E-12" />
+      <entry key="M2" value="4.252060564139349E-6" />
+      <entry key="M5" value="0.025926952492195933" />
+      <entry key="M10" value="0.5342805424974321" />
+      <entry key="M15" value="1.5966370300713844" />
+      <entry key="M30" value="6.954771314242586" />
+      <entry key="H1" value="24.20629510857661" />
+      <entry key="H2" value="63.19107252659779" />
+      <entry key="H4" value="123.47150168997182" />
+      <entry key="D1" value="255.80922260584836" />
+      <entry key="W1" value="295.605088471057" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3074463931134446" />
+      <entry key="MS500" value="1.7997342546591621" />
+      <entry key="S2" value="1.9459670942773246" />
+      <entry key="S5" value="1.979137798593921" />
+      <entry key="S10" value="2.116059700904244" />
+      <entry key="S30" value="5.050439001707371" />
+      <entry key="S60" value="8.765539674529691" />
+      <entry key="M2" value="12.073946953565729" />
+      <entry key="M5" value="14.863361702592925" />
+      <entry key="M10" value="17.35376198947528" />
+      <entry key="M15" value="20.65010749055961" />
+      <entry key="M30" value="34.84727832938912" />
+      <entry key="H1" value="78.56103746044231" />
+      <entry key="H2" value="179.19607642328344" />
+      <entry key="H4" value="338.9682163878484" />
+      <entry key="D1" value="696.5137750481387" />
+      <entry key="W1" value="804.8444410028654" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3N8nwMAFtjfopboKoNG0mf6OVZU" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Battleship.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.MazeExplorer.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/Aravan_nout/IdeaProjects/ExtraPointsProjectForFinal/src/Main.java",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8d05288a-6a21-46da-b432-cdf8d480d100" name="Changes" comment="" />
+      <created>1796637802464</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796637802464</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="1.0" />
+    <option name="LAST_COMMIT_MESSAGE" value="1.0" />
+  </component>
+</project>
