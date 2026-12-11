@@ -70,7 +70,7 @@ public class MazeExplorer {
         }
 
         if (mazePlay[playerLocRow][playerLocColumn] == 2) {
-            System.out.println("Congratulations you have enough brain skills to win ");
+            System.out.println("Congratulations you win ");
             System.out.println("Moves: " + moves);
         }
 
